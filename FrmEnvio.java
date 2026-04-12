@@ -1,9 +1,22 @@
 package vista;
 
-import javax.swing.*;
-import java.awt.*;
-import modelos.*;
-import servicios.*;
+import javax.swing.JFrame;
+import javax.swing.JTable;
+import javax.swing.JTextField;
+import javax.swing.JComboBox;
+import javax.swing.JLabel;
+import javax.swing.JPanel;
+import javax.swing.JButton;
+import javax.swing.JScrollPane;
+
+import java.awt.BorderLayout;
+import java.awt.GridLayout;
+
+import modelos.Envio;
+import modelos.EnvioTerrestre;
+import modelos.EnvioAereo;
+import modelos.EnvioMaritimo;
+import servicios.EnvioServicio;
 
 public class FrmEnvio extends JFrame {
 
@@ -55,8 +68,6 @@ public class FrmEnvio extends JFrame {
 
         add(botones, BorderLayout.SOUTH);
 
-        // EVENTOS
-
         btnAgregar.addActionListener(e -> {
 
             String cliente = txtCliente.getText();
@@ -85,4 +96,8 @@ public class FrmEnvio extends JFrame {
             }
         });
     }
+}
+            
+        
+
 }
